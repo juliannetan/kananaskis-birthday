@@ -82,3 +82,4 @@
 - [x] Meetup: Evett's place (E-V-E-T-T) by 12:30pm, on the itinerary and the drive line
 - [x] Pin Evett's address (6720 Temple Drive Northeast, Calgary) on a Google Maps embed with directions
 - [x] Correct Evett's spelling, remove the late-arrival line, and add the two-car pickup plan
+- [x] Add a swimsuit to the packing list and remove "That's it, really."
