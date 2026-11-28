@@ -97,4 +97,4 @@
 - [x] Pickup times on the carpool cards: Jolois picks up Bianca at 11:45am, Marinel picks up Tyra at 12:00pm
 - [x] Stay details from the host email on the page: check-in from 4:00pm, check-out by 11:00am, Unit 403 floor 4, one parking stall per unit + first-come-first-serve second car + 7'0" parkade ceiling; door code, parkade code and WiFi kept off the public page
 - [x] Dedicated parking stall printed on the page: stall 11, in the Parking fact and the line under the stay facts
-- [x] Locked section renamed "The keys" (owner pick): invite button, page heading, meta titles and unlock button updated; route stays /guest-details
+- [x] Locked section titled "Door codes & Wi-Fi" (owner pick): invite button, page heading, meta titles and unlock button updated; route stays /guest-details
