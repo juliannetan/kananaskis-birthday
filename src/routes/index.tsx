@@ -24,7 +24,7 @@ const timeline = [
   { time: `By ${invitation.spaSlotLabel}`, title: "Spa and chill", icon: Waves, note: "Towels, spa shoes, robe, and lockers provided. Sun hopefully too." },
   { time: "Whenever we’re ready", title: "Check in", icon: Moon, note: <><strong>Your accommodation is already taken care of, and it’s my gift</strong> — {invitation.accommodationArticle} {invitation.accommodationKind} in Canmore, about 40 minutes from the spa; the address is just below.</> },
   { time: "Until hopefully-not-so-late", title: "Dinner", icon: Check, note: "Good food, a gentle night, I think. We’re prepping dinner at the Airbnb — just bring yourself." },
-  { time: "Sunday, November 29", title: "Brunch", icon: Coffee, note: "Really loose — maybe brunch, maybe a walk around. Check out by 11am." },
+  { time: "Sunday, November 29", title: "Brunch", icon: Coffee, note: "Check out by 11am, then maybe brunch or a walk around." },
 ];
 
 
