@@ -31,7 +31,7 @@ export const invitation = {
   parkingStall: '15',
   visitorParkingStalls: { first: 24, last: 34, location: 'outdoors only' },
   streetParkingWalkMinutes: { min: 2, max: 5 },
-  parkingSecondCar: 'Second car: visitor stalls 24–34 outdoors, the street, or any empty underground stall — the paid lot isn’t running yet.',
+  parkingSecondCar: 'Second car: outdoor visitor stalls 24–34 or nearby street parking.',
   parkingRegistrationRequired: false,
   parkingPaymentRequired: false,
   arrivalDirections: 'Ascent is the middle of three new buildings, opposite Tim Hortons and Wendy’s. Parkade up front on the left — keypad on the left, watch for exiting cars.',
