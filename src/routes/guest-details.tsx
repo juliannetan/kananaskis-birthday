@@ -87,6 +87,7 @@ function GuestDetailsPage() {
         <label htmlFor="guest-password">Guest password</label>
         <input id="guest-password" name="password" type="password" autoComplete="current-password" required maxLength={256} aria-describedby={error ? "guest-error" : undefined} />
         <Button type="submit" disabled={pending} className="guest-unlock"><UnlockKeyhole />{pending ? "Opening…" : "Unlock"}</Button>
+        <p className="guest-hint">No password? Ask Julianne.</p>
       </form>}
       {error && <p id="guest-error" role="alert" className="guest-error">{error}</p>}
     </section>

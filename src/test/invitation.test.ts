@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 
 const pageSource = readFileSync(path.resolve(process.cwd(), 'src/routes/index.tsx'), 'utf8');
+const guestPageSource = readFileSync(path.resolve(process.cwd(), 'src/routes/guest-details.tsx'), 'utf8');
 import { invitation } from '@/lib/invitation';
 
 describe('Birthday invitation requirements', () => {
@@ -132,5 +133,9 @@ describe('Birthday invitation requirements', () => {
     expect(spa.hostname).toBe('maps.apple.com');
     expect(spa.searchParams.get('daddr')).toBe('Yora Nordic Spa, Kananaskis Village, AB');
     expect(spa.searchParams.get('dirflg')).toBe('d');
+  });
+  it('tells guests without the password to ask Julianne', () => {
+    expect(guestPageSource).toContain('No password? Ask Julianne.');
+    expect(guestPageSource).toContain('guest-hint');
   });
 });
