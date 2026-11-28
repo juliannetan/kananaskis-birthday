@@ -3,7 +3,7 @@
 - [x] Westward drive visual, real map, 1h15 timing
 - [x] Funny degenerate tone, birthday girl Tyra
 - [x] Accommodation taken care of by hosts — page says guests book nothing
-- [ ] Dinner venue + time (waiting on owner)
+- [x] Dinner at the Airbnb, prepared by the hosts, with relaxed timing
 - [x] GitHub Pages static invitation setup (workflow added; remote deployment not yet run)
 - [x] Hide the "Edit with Lovable" badge — published site stays view-only for visitors
 - [x] Remove both photos containing a person; replaced with people-free spa scenes
@@ -39,6 +39,7 @@
 - [x] First itinerary entry is now "Arrivals" — carpooling out of Calgary around 2pm, missing it is no worries, we'll see you at the spa
 - [x] Itinerary trimmed to 5: "Check in", "Brunch" (with "Stay the day and leave as late as we'd like"), and the "A very slow goodbye" entry deleted
 - [ ] Push the whole batch live to funistheway.com (owner to approve)
+- [x] Offer Apple Maps as an alternative to Google Maps for both directions links on iPhones and iPads
 - [x] "Less party, more pool" eyebrow removed — the intro opens straight on "The group chat / In real life"
 - [x] Drive heading "Go west" replaced with "Into the Mountains"
 - [x] Tally form description simplified to the RSVP-only wording with the 😉 and 🌻 lines; spa-pass note and all questions kept

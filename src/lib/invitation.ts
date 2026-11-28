@@ -8,6 +8,8 @@ export const invitation = {
   meetUpMapUrl: 'https://www.google.com/maps?q=6720+Temple+Drive+NE,+Calgary,+AB&output=embed',
   meetUpDirectionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=6720+Temple+Drive+NE,+Calgary,+AB&travelmode=driving',
   spaDirectionsUrl: 'https://www.google.com/maps/dir/?api=1&origin=Calgary,+AB&destination=Yora+Nordic+Spa,+Kananaskis+Village,+AB&travelmode=driving',
+  meetUpAppleDirectionsUrl: 'https://maps.apple.com/?daddr=6720+Temple+Drive+NE,+Calgary,+AB&dirflg=d',
+  spaAppleDirectionsUrl: 'https://maps.apple.com/?saddr=Calgary,+AB&daddr=Yora+Nordic+Spa,+Kananaskis+Village,+AB&dirflg=d',
   carpool: [
     { car: 'Evett’s car', driver: 'Julianne', pickup: 'Marinel picks up Tyra' },
     { car: 'Jolois’s car', driver: 'Jolois', pickup: 'Jolois picks up Bianca' },
