@@ -39,4 +39,13 @@ describe('Birthday invitation requirements', () => {
   it('links the stay guidebook for questions and what to bring', () => {
     expect(invitation.guidebookUrl).toBe('https://guide.touchstay.com/guest/bxaG3PomW6bIl');
   });
+  it('meets at Evette’s place by 12:30pm before carpooling out', () => {
+    expect(invitation.meetUpPlace).toBe('Evette’s place');
+    expect(invitation.departureLabel).toBe('12:30pm');
+  });
+  it('pins the meetup address in Calgary', () => {
+    expect(invitation.meetUpAddress).toBe('6720 Temple Drive Northeast, Calgary');
+    expect(invitation.meetUpMapUrl).toContain('6720+Temple+Drive+NE');
+    expect(invitation.meetUpDirectionsUrl).toContain('destination=6720+Temple+Drive+NE');
+  });
 });

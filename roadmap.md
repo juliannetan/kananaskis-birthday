@@ -79,3 +79,5 @@
 - [x] Favicon is now a sunflower (golden petals, espresso centre) — public/favicon.png, old Lovable icon removed
 - [x] Update departure to 12:30pm, spa and booking prompts to 2pm, and Tally (verified on invitation preview and published Tally)
 - [x] Add the Touchstay stay guidebook link + things to bring: pajamas, a non-glass water bottle
+- [x] Meetup: Evette's place (E-V-E-T-T) by 12:30pm, on the itinerary and the drive line
+- [x] Pin Evette's address (6720 Temple Drive Northeast, Calgary) on a Google Maps embed with directions
