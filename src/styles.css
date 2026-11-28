@@ -196,6 +196,13 @@ p { line-height: 1.7; }
 .stay-address-line { margin: 0; font-size: 16px; line-height: 1.6; color: var(--foreground); }
 .stay-directions { padding-inline: 0; color: var(--foreground); font-size: 12px; min-height: 44px; }
 
+/* Check-in, check-out, the unit and parking — the four things everyone asks. */
+.stay-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 24px; width: 100%; margin-top: 6px; padding-top: 24px; border-top: 1px solid var(--border); }
+.stay-fact { display: grid; gap: 5px; }
+.stay-fact .eyebrow { margin: 0; }
+.stay-fact p:last-child { margin: 0; font-size: 15px; line-height: 1.45; color: var(--foreground); }
+.stay-parking { margin: 0; font-size: 13px; line-height: 1.7; color: var(--muted-foreground); max-width: 46ch; }
+
 @media (min-width: 768px) {
   .page-width { width: min(100% - 96px, 1120px); }
   h2 { font-size: 60px; }
@@ -233,6 +240,8 @@ p { line-height: 1.7; }
   .guide-section { grid-template-columns: 1fr 1.25fr; gap: 90px; padding-block: 110px; align-items: start; }
   .guide-copy { font-size: 15px; }
   .stay-address-line { font-size: 18px; }
+  .stay-fact p:last-child { font-size: 17px; }
+  .stay-parking { font-size: 14px; }
 }
 @media (max-width: 374px) {
   .page-width { width: calc(100% - 36px); }

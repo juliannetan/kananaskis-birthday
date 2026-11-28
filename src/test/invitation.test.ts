@@ -57,6 +57,24 @@ describe('Birthday invitation requirements', () => {
     expect(pageSource.toLowerCase()).not.toContain('hot pot');
     expect(pageSource.toLowerCase()).not.toContain('hotpot');
   });
+  it('prints check-in, check-out, the unit and parking, and keeps the codes off the page', () => {
+    expect(invitation.checkInLabel).toBe('From 4:00pm');
+    expect(invitation.checkOutLabel).toBe('By 11:00am');
+    expect(invitation.stayUnit).toBe('Unit 403, floor 4');
+    expect(invitation.parkingLabel).toBe('One stall per unit');
+    expect(pageSource).toContain('invitation.checkInLabel');
+    expect(pageSource).toContain('invitation.checkOutLabel');
+    expect(pageSource).toContain('invitation.stayUnit');
+    expect(pageSource).toContain('invitation.parkingLabel');
+    expect(pageSource).not.toContain('5826');
+    expect(pageSource).not.toContain('461936');
+    expect(pageSource.toLowerCase()).not.toContain('hydeaway403');
+    expect(pageSource).not.toContain('GY-93XVmwtC');
+  });
+  it('keeps Sunday loose but honest about the 11am check-out', () => {
+    expect(pageSource).toContain('Check out by 11am');
+    expect(pageSource).not.toContain('leave as late as we’d like');
+  });
   it('sends RSVP to the published Tally form', () => {
     expect(invitation.tallyUrl).toBe('https://tally.so/r/RWKekP');
   });
