@@ -39,6 +39,7 @@
 - [x] First itinerary entry is now "Arrivals" — carpooling out of Calgary around 2pm, missing it is no worries, we'll see you at the spa
 - [x] Itinerary trimmed to 5: "Check in", "Brunch" (with "Stay the day and leave as late as we'd like"), and the "A very slow goodbye" entry deleted
 - [ ] Push the whole batch live to funistheway.com (owner to approve)
+- [x] Add password-protected guest details with server-only access codes and Wi-Fi, unlock/lock controls, and security tests; verified on phone and desktop
 - [x] Offer Apple Maps as an alternative to Google Maps for both directions links on iPhones and iPads
 - [x] "Less party, more pool" eyebrow removed — the intro opens straight on "The group chat / In real life"
 - [x] Drive heading "Go west" replaced with "Into the Mountains"
