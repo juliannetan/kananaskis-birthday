@@ -34,7 +34,7 @@ export const invitation = {
   parkingSecondCar: 'Second car: outdoor visitor stalls 24–34 or nearby street parking.',
   parkingRegistrationRequired: false,
   parkingPaymentRequired: false,
-  arrivalDirections: 'Ascent is the middle of three new buildings, opposite Tim Hortons and Wendy’s. Parkade up front on the left — keypad on the left, watch for exiting cars.',
+  arrivalDirections: 'Ascent is the middle of three new buildings, opposite Tim Hortons and Wendy’s. Drive around to the front: parkade left, visitor parking right. Enter the parkade on the left side; keypad on the left. Drive slowly and watch for exiting cars.',
   elevatorDirections: 'Elevators are mid-parkade, opposite stalls 63–64. Floor 4, then left to Unit 403.',
   parkadeHeight: `7'0"`,
   spaSlotLabel: '2pm',
