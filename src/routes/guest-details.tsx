@@ -11,9 +11,9 @@ const detailsQuery = queryOptions({ queryKey: ["private-guest-details"], queryFn
 export const Route = createFileRoute("/guest-details")({
   loader: ({ context }) => context.queryClient.ensureQueryData(detailsQuery),
   head: () => ({ meta: [
-    { title: "Guest Details · Tyra’s Birthday" },
+    { title: "The Keys · Tyra’s Birthday" },
     { name: "description", content: "Private stay details for Tyra’s birthday weekend in Canmore." },
-    { property: "og:title", content: "Guest Details · Tyra’s Birthday" },
+    { property: "og:title", content: "The Keys · Tyra’s Birthday" },
     { property: "og:description", content: "Private stay details for the birthday weekend." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
@@ -45,8 +45,8 @@ function GuestDetailsPage() {
         form.reset();
         await queryClient.invalidateQueries({ queryKey: detailsQuery.queryKey });
         await router.invalidate();
-      } else setError(result.unavailable ? "Guest details are temporarily unavailable. Please ask Julianne." : "That password isn’t right. Try again.");
-    } catch { setError("Couldn’t open the details. Please try again."); }
+      } else setError(result.unavailable ? "The keys are temporarily unavailable. Please ask Julianne." : "That password isn’t right. Try again.");
+    } catch { setError("Couldn’t open the keys. Please try again."); }
     finally { setPending(false); }
   }
 
@@ -77,7 +77,7 @@ function GuestDetailsPage() {
     <Button asChild variant="ghost" className="guest-back"><Link to="/" hash="guidebook"><ArrowLeft /> Back to the invitation</Link></Button>
     <section className="guest-section">
       <p className="eyebrow text-gold">For the birthday crew</p>
-      <h1>Guest details</h1>
+      <h1>The keys</h1>
       {data.details ? <>
         <div className="guest-status"><UnlockKeyhole size={16} /><span>The stay, unlocked</span><Button variant="ghost" disabled={pending} onClick={lockAgain}><LockKeyhole /> Lock</Button></div>
         <dl className="guest-values">{fields.map(({ label, value }) => <div key={label}><dt>{label}</dt><dd><span>{value}</span><Button variant="ghost" size="icon" aria-label={`Copy ${label.toLowerCase()}`} title={`Copy ${label.toLowerCase()}`} onClick={() => copy(label, value)}>{copied === label ? <Check /> : <Copy />}</Button></dd></div>)}</dl>
@@ -86,7 +86,7 @@ function GuestDetailsPage() {
         <LockKeyhole className="text-gold" size={22} strokeWidth={1.3} />
         <label htmlFor="guest-password">Guest password</label>
         <input id="guest-password" name="password" type="password" autoComplete="current-password" required maxLength={256} aria-describedby={error ? "guest-error" : undefined} />
-        <Button type="submit" disabled={pending} className="guest-unlock"><UnlockKeyhole />{pending ? "Opening…" : "Open guest details"}</Button>
+        <Button type="submit" disabled={pending} className="guest-unlock"><UnlockKeyhole />{pending ? "Opening…" : "Unlock"}</Button>
       </form>}
       {error && <p id="guest-error" role="alert" className="guest-error">{error}</p>}
     </section>
