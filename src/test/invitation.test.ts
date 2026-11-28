@@ -24,7 +24,14 @@ describe('Birthday invitation requirements', () => {
     expect(invitation.accommodationCovered).toBe(true);
     expect(invitation.accommodationTown).toBe('Canmore');
     expect(invitation.accommodationDriveMinutes).toBe(40);
-    expect(invitation.accommodationAddressTiming).toBe('closer to the date');
+  });
+  it('prints the Airbnb address in Canmore with directions to it', () => {
+    expect(invitation.accommodationAddress).toBe('1730 Bow Valley Trail, Canmore, Alberta T1W 2X3');
+    expect(pageSource).toContain('invitation.accommodationAddress');
+    expect(pageSource).toContain('stay-address-line');
+    expect(pageSource).not.toContain('I’ll send the address closer to the date');
+    expect(invitation.accommodationDirectionsUrl).toBe('https://www.google.com/maps/dir/?api=1&destination=1730+Bow+Valley+Trail,+Canmore,+AB+T1W+2X3&travelmode=driving');
+    expect(invitation.accommodationAppleDirectionsUrl).toBe('https://maps.apple.com/?daddr=1730+Bow+Valley+Trail,+Canmore,+AB+T1W+2X3&dirflg=d');
   });
 
   it('no longer asks guests to book the spa pass — everyone has booked', () => {
@@ -65,8 +72,8 @@ describe('Birthday invitation requirements', () => {
   });
   it('organizes the two cars and their pickups', () => {
     expect(invitation.carpool).toEqual([
-      { car: 'Evett’s car', driver: 'Julianne', pickup: 'Marinel picks up Tyra' },
-      { car: 'Jolois’s car', driver: 'Jolois', pickup: 'Jolois picks up Bianca' },
+      { car: 'Evett’s car', driver: 'Julianne', pickup: 'Marinel picks up Tyra at 12:00pm' },
+      { car: 'Jolois’s car', driver: 'Jolois', pickup: 'Jolois picks up Bianca at 11:45am' },
     ]);
   });
   it('pins the meetup address in Calgary', () => {

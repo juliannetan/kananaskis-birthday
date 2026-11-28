@@ -92,3 +92,5 @@
 - [x] Dinner line smoothed to flow and sound handled: "Good food, a gentle night, I think. We're prepping dinner at the Airbnb — just bring yourself." Hot pot remains a surprise.
 - [x] Stay section heading changed to "What to bring / and what to know" — "Questions" cut because no questions sit underneath it
 - [x] Map links open the Google Maps app on phones (same-tab on touch, new tab on desktop); spa directions URL moved into invitation.ts
+- [x] Airbnb address printed on the page: 1730 Bow Valley Trail, Canmore, Alberta T1W 2X3, with Google/Apple directions in The stay; check-in line now points to it instead of "I'll send the address closer to the date"
+- [x] Pickup times on the carpool cards: Jolois picks up Bianca at 11:45am, Marinel picks up Tyra at 12:00pm

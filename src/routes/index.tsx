@@ -21,7 +21,7 @@ export const Route = createFileRoute("/")({
 const timeline = [
   { time: `By ${invitation.departureLabel}`, title: "Departures", icon: Car, note: `We’re meeting at ${invitation.meetUpPlace} by ${invitation.departureLabel} and carpooling out from there.` },
   { time: `By ${invitation.spaSlotLabel}`, title: "Spa and chill", icon: Waves, note: "Towels, spa shoes, robe, and lockers provided. Sun hopefully too." },
-  { time: "Whenever we’re ready", title: "Check in", icon: Moon, note: <><strong>Your accommodation is already taken care of, and it’s my gift</strong> — {invitation.accommodationArticle} {invitation.accommodationKind} in Canmore, about 40 minutes from the spa; I’ll send the address closer to the date.</> },
+  { time: "Whenever we’re ready", title: "Check in", icon: Moon, note: <><strong>Your accommodation is already taken care of, and it’s my gift</strong> — {invitation.accommodationArticle} {invitation.accommodationKind} in Canmore, about 40 minutes from the spa; the address is just below.</> },
   { time: "Until hopefully-not-so-late", title: "Dinner", icon: Check, note: "Good food, a gentle night, I think. We’re prepping dinner at the Airbnb — just bring yourself." },
   { time: "Sunday, November 29", title: "Brunch", icon: Coffee, note: "Really loose — maybe brunch, maybe a short hike. Stay the day and leave as late as we’d like." },
 ];
@@ -54,7 +54,7 @@ function Index() {
 
       <section className="guide-section page-width" id="guidebook">
         <div className="guide-heading"><p className="eyebrow text-gold">The stay</p><h2>What to bring<br /><em>and what to know</em></h2></div>
-        <div className="guide-body"><p className="guide-copy">Bring a swimsuit, a set of pajamas, and a non-glass water bottle.</p><p className="guide-copy">Everything else — check-in, parking, the WiFi, the house rules — is in the guidebook.</p><a className="guide-link" href={invitation.guidebookUrl} target="_blank" rel="noreferrer">Open the guidebook <ArrowUpRight size={13} aria-hidden="true" /></a></div>
+        <div className="guide-body"><p className="guide-copy">Bring a swimsuit, a set of pajamas, and a non-glass water bottle.</p><p className="guide-copy">Everything else — check-in, parking, the WiFi, the house rules — is in the guidebook.</p><a className="guide-link" href={invitation.guidebookUrl} target="_blank" rel="noreferrer">Open the guidebook <ArrowUpRight size={13} aria-hidden="true" /></a><div className="stay-address"><p className="eyebrow text-gold">The address</p><p className="stay-address-line">{invitation.accommodationAddress}</p><MapDirections googleUrl={invitation.accommodationDirectionsUrl} appleUrl={invitation.accommodationAppleDirectionsUrl} className="stay-directions" /></div></div>
       </section>
 
       <div className="closing-band"><section id="rsvp" className="rsvp-section page-width"><Mountain className="rsvp-mountain" size={40} strokeWidth={1} aria-hidden="true" /><span className="rsvp-date"><strong>See you in the Mountains.</strong><span>November 28 – 29 · Tyra’s Birthday</span></span></section>
