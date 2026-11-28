@@ -171,6 +171,19 @@ p { line-height: 1.7; }
 .meet-map iframe { width: 100%; height: 100%; border: 0; filter: grayscale(1) sepia(.22) contrast(.96) brightness(1.03); }
 .meet-directions { padding-inline: 0; color: var(--alpine-foreground); font-size: 12px; min-height: 44px; }
 
+/* Two cars, with every driver and pickup visible at a glance. */
+.carpool-block { padding-block: 26px; border-bottom: 1px solid var(--alpine-border); }
+.carpool-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; margin-bottom: 18px; }
+.carpool-heading .eyebrow { margin: 0; }
+.carpool-heading > p:last-child { margin: 0; font-family: var(--font-display); font-size: 21px; line-height: 1.2; text-align: right; }
+.carpool-grid { display: grid; gap: 0; }
+.carpool-card { position: relative; display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 12px; padding-block: 18px; }
+.carpool-card + .carpool-card { border-top: 1px solid var(--alpine-border); }
+.carpool-card > svg { width: 22px; color: var(--gold); margin-top: 3px; }
+.carpool-car { font-size: 10px; line-height: 1.6; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); }
+.carpool-card h4 { margin: 4px 0 3px; font-family: var(--font-display); font-size: 25px; font-weight: 400; line-height: 1.2; }
+.carpool-pickup { margin: 0; font-size: 13px; line-height: 1.6; color: var(--alpine-muted); }
+
 /* The stay: guidebook link and the only two things to bring. */
 .guide-section { display: grid; gap: 24px; padding-block: 52px; border-top: 1px solid var(--border); }
 .guide-heading h2 { line-height: 1.18; }
@@ -210,6 +223,12 @@ p { line-height: 1.7; }
   .spa-pass-note { margin-top: 28px; }
   .meet-block { grid-template-columns: 1fr 1.15fr; gap: 46px; align-items: center; padding-bottom: 44px; }
   .meet-map { height: 280px; }
+  .carpool-block { padding-block: 36px; }
+  .carpool-heading { margin-bottom: 8px; }
+  .carpool-heading > p:last-child { font-size: 24px; }
+  .carpool-grid { grid-template-columns: 1fr 1fr; }
+  .carpool-card { padding: 24px 34px 24px 0; }
+  .carpool-card + .carpool-card { border-top: 0; border-left: 1px solid var(--alpine-border); padding-left: 34px; }
   .guide-section { grid-template-columns: 1fr 1.25fr; gap: 90px; padding-block: 110px; align-items: start; }
   .guide-copy { font-size: 15px; }
 }

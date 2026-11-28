@@ -19,7 +19,7 @@ export const Route = createFileRoute("/")({
 });
 
 const timeline = [
-  { time: `By ${invitation.departureLabel}`, title: "Departures", icon: Car, note: `We’re meeting at ${invitation.meetUpPlace} by ${invitation.departureLabel} and carpooling out from there. Can’t make it? No worries at all — we’ll see you at the spa.` },
+  { time: `By ${invitation.departureLabel}`, title: "Departures", icon: Car, note: `We’re meeting at ${invitation.meetUpPlace} by ${invitation.departureLabel} and carpooling out from there.` },
   { time: `By ${invitation.spaSlotLabel}`, title: "Spa and chill", icon: Waves, note: "Towels, spa shoes, robe, and lockers provided. Sun hopefully too." },
   { time: "Whenever we’re ready", title: "Check in", icon: Moon, note: <><strong>Your accommodation is already taken care of, and it’s my gift</strong> — a place in Canmore, about 40 minutes from the spa; I’ll send the address closer to the date.</> },
   { time: "Until hopefully-not-so-late", title: "Dinner", icon: Check, note: "Good food, a gentle night, I think." },
@@ -65,5 +65,52 @@ function Index() {
 }
 
 function Journey() {
-  return <section className="journey-section" id="the-drive"><div className="page-width"><div className="meet-block"><div className="meet-copy"><p className="eyebrow text-gold">Meet here</p><h3>{invitation.meetUpPlace}</h3><p className="meet-address">{invitation.meetUpAddress}</p><p className="meet-time">By {invitation.departureLabel}</p><Button asChild variant="link" className="meet-directions"><a href={invitation.meetUpDirectionsUrl} target="_blank" rel="noreferrer">Open directions <ArrowUpRight /></a></Button></div><div className="meet-map"><iframe title="Map pinning the meetup address in Calgary" src={invitation.meetUpMapUrl} loading="lazy" referrerPolicy="no-referrer-when-downgrade" /></div></div><div className="route-line"><div className="route-origin"><MapPin size={24} strokeWidth={1.2} /><h3>Calgary</h3><span>Leave around {invitation.departureLabel}</span></div><div className="route-middle"><span>HWY 1 → HWY 40 SOUTH</span><div className="route-track"><Car size={22} /><ArrowRight size={22} /></div><span>~100 KM · ~1 HR 15 MIN</span></div><div className="route-destination"><Mountain size={24} strokeWidth={1.2} /><h3>Yora Nordic Spa</h3><span>Arrive by {invitation.spaSlotLabel}</span></div></div><div className="drive-note"><span>Same place, new name. Google still lists it as Kananaskis Nordic Spa.<br />Kananaskis charges a conservation pass — $15 per vehicle per day. Carpools are a W.</span></div><div className="map-frame"><iframe title="Map from Calgary to Yora Nordic Spa Kananaskis" src="https://www.google.com/maps?saddr=Calgary,+AB&daddr=Yora+Nordic+Spa,+Kananaskis+Village,+AB&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade" /></div><Button asChild variant="link" className="directions-link"><a href="https://www.google.com/maps/dir/?api=1&origin=Calgary,+AB&destination=Yora+Nordic+Spa,+Kananaskis+Village,+AB" target="_blank" rel="noreferrer">Open directions <ArrowUpRight /></a></Button></div></section>;
+  return (
+    <section className="journey-section" id="the-drive">
+      <div className="page-width">
+        <div className="meet-block">
+          <div className="meet-copy">
+            <p className="eyebrow text-gold">Meet here</p>
+            <h3>{invitation.meetUpPlace}</h3>
+            <p className="meet-address">{invitation.meetUpAddress}</p>
+            <p className="meet-time">By {invitation.departureLabel}</p>
+            <Button asChild variant="link" className="meet-directions">
+              <a href={invitation.meetUpDirectionsUrl} target="_blank" rel="noreferrer">Open directions <ArrowUpRight /></a>
+            </Button>
+          </div>
+          <div className="meet-map">
+            <iframe title="Map pinning the meetup address in Calgary" src={invitation.meetUpMapUrl} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+          </div>
+        </div>
+
+        <div className="carpool-block" aria-label="Carpool plan">
+          <div className="carpool-heading">
+            <p className="eyebrow text-gold">The carpool</p>
+            <p>Two cars, everyone sorted</p>
+          </div>
+          <div className="carpool-grid">
+            {invitation.carpool.map(({ car, driver, pickup }) => (
+              <div className="carpool-card" key={car}>
+                <Car size={22} strokeWidth={1.3} aria-hidden="true" />
+                <div>
+                  <p className="carpool-car">{car}</p>
+                  <h4>{driver} driving</h4>
+                  <p className="carpool-pickup">{pickup}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="route-line">
+          <div className="route-origin"><MapPin size={24} strokeWidth={1.2} /><h3>Calgary</h3><span>Leave around {invitation.departureLabel}</span></div>
+          <div className="route-middle"><span>HWY 1 → HWY 40 SOUTH</span><div className="route-track"><Car size={22} /><ArrowRight size={22} /></div><span>~100 KM · ~1 HR 15 MIN</span></div>
+          <div className="route-destination"><Mountain size={24} strokeWidth={1.2} /><h3>Yora Nordic Spa</h3><span>Arrive by {invitation.spaSlotLabel}</span></div>
+        </div>
+        <div className="drive-note"><span>Same place, new name. Google still lists it as Kananaskis Nordic Spa.<br />Kananaskis charges a conservation pass — $15 per vehicle per day. Carpools are a W.</span></div>
+        <div className="map-frame"><iframe title="Map from Calgary to Yora Nordic Spa Kananaskis" src="https://www.google.com/maps?saddr=Calgary,+AB&daddr=Yora+Nordic+Spa,+Kananaskis+Village,+AB&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade" /></div>
+        <Button asChild variant="link" className="directions-link"><a href="https://www.google.com/maps/dir/?api=1&origin=Calgary,+AB&destination=Yora+Nordic+Spa,+Kananaskis+Village,+AB" target="_blank" rel="noreferrer">Open directions <ArrowUpRight /></a></Button>
+      </div>
+    </section>
+  );
 }

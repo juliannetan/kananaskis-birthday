@@ -39,9 +39,15 @@ describe('Birthday invitation requirements', () => {
   it('links the stay guidebook for questions and what to bring', () => {
     expect(invitation.guidebookUrl).toBe('https://guide.touchstay.com/guest/bxaG3PomW6bIl');
   });
-  it('meets at Evette’s place by 12:30pm before carpooling out', () => {
-    expect(invitation.meetUpPlace).toBe('Evette’s place');
+  it('meets at Evett’s place by 12:30pm before carpooling out', () => {
+    expect(invitation.meetUpPlace).toBe('Evett’s place');
     expect(invitation.departureLabel).toBe('12:30pm');
+  });
+  it('organizes the two cars and their pickups', () => {
+    expect(invitation.carpool).toEqual([
+      { car: 'Evett’s car', driver: 'Julianne', pickup: 'Marinel picks up Tyra' },
+      { car: 'Jolois’s car', driver: 'Jolois', pickup: 'Jolois picks up Bianca' },
+    ]);
   });
   it('pins the meetup address in Calgary', () => {
     expect(invitation.meetUpAddress).toBe('6720 Temple Drive Northeast, Calgary');
