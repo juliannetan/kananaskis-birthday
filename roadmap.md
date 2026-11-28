@@ -87,3 +87,4 @@
 - [x] Dinner is at the rental itself — page reads "Dinner's at the house."; the stay is named a guesthouse in Canmore
 - [x] Rental word settled: it's a unit like an apartment, so the page says "a suite in Canmore" and "Dinner's at the suite."
 - [x] Hot pot dinner kept a surprise — no hot pot wording on the page or in Tally
+- [x] Venue word settled with the owner: the page says "an Airbnb in Canmore" and "Dinner's at the Airbnb."

@@ -42,10 +42,11 @@ describe('Birthday invitation requirements', () => {
     expect(invitation.arrivalHour).toBe(14);
     expect(invitation.arrivalMinute).toBe(0);
   });
-  it('puts dinner at the rental itself, in the Canmore suite, and keeps the hot pot a surprise', () => {
-    expect(invitation.accommodationKind).toBe('suite');
+  it('puts dinner at the rental itself, in the Canmore Airbnb, and keeps the hot pot a surprise', () => {
+    expect(invitation.accommodationKind).toBe('Airbnb');
+    expect(invitation.accommodationArticle).toBe('an');
     expect(pageSource).toContain('invitation.accommodationKind');
-    expect(pageSource).toContain('Dinner’s at the suite.');
+    expect(pageSource).toContain('Dinner’s at the Airbnb.');
     expect(pageSource.toLowerCase()).not.toContain('hot pot');
     expect(pageSource.toLowerCase()).not.toContain('hotpot');
   });
