@@ -61,7 +61,7 @@ describe('Birthday invitation requirements', () => {
     expect(invitation.checkInLabel).toBe('From 4:00pm');
     expect(invitation.checkOutLabel).toBe('By 11:00am');
     expect(invitation.stayUnit).toBe('Unit 403, floor 4');
-    expect(invitation.parkingStall).toBe('11');
+    expect(invitation.parkingStall).toBe('15');
     expect(pageSource).toContain('invitation.checkInLabel');
     expect(pageSource).toContain('invitation.checkOutLabel');
     expect(pageSource).toContain('invitation.stayUnit');
@@ -70,6 +70,18 @@ describe('Birthday invitation requirements', () => {
     expect(pageSource).not.toContain('461936');
     expect(pageSource.toLowerCase()).not.toContain('hydeaway403');
     expect(pageSource).not.toContain('GY-93XVmwtC');
+  });
+  it('limits visitor parking to outdoor stalls 24 through 34', () => {
+    expect(invitation.visitorParkingStalls).toEqual({ first: 24, last: 34, location: 'outdoors only' });
+  });
+  it('allows a two to five minute walk from nearby street parking', () => {
+    expect(invitation.streetParkingWalkMinutes).toEqual({ min: 2, max: 5 });
+  });
+  it('requires no parking registration at the time of the stay', () => {
+    expect(invitation.parkingRegistrationRequired).toBe(false);
+  });
+  it('requires no parking payment at the time of the stay', () => {
+    expect(invitation.parkingPaymentRequired).toBe(false);
   });
   it('keeps Sunday loose but honest about the 11am check-out', () => {
     expect(pageSource).toContain('Check out by 11am');
