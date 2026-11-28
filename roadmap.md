@@ -106,3 +106,4 @@
 
 - [x] Keep the 7-foot clearance with dedicated underground parking, separate from outdoor visitor parking
 - [x] Locked door-codes page tells guests without the password to ask Julianne
+- [x] Locked door-codes page says "Ask me" instead of naming Julianne

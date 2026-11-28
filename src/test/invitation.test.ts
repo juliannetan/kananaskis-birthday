@@ -134,8 +134,9 @@ describe('Birthday invitation requirements', () => {
     expect(spa.searchParams.get('daddr')).toBe('Yora Nordic Spa, Kananaskis Village, AB');
     expect(spa.searchParams.get('dirflg')).toBe('d');
   });
-  it('tells guests without the password to ask Julianne', () => {
-    expect(guestPageSource).toContain('No password? Ask Julianne.');
+  it('tells guests without the password to ask me', () => {
+    expect(guestPageSource).toContain('No password? Ask me.');
     expect(guestPageSource).toContain('guest-hint');
+    expect(guestPageSource).not.toContain('Julianne');
   });
 });
