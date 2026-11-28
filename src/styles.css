@@ -161,6 +161,17 @@ p { line-height: 1.7; }
 .spa-pass-note strong { color: var(--foreground); font-weight: 500; }
 .spa-pass-note a { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; padding-block: 12px; color: color-mix(in oklab, var(--gold) 72%, var(--foreground)); font-size: 11.5px; letter-spacing: .09em; text-transform: uppercase; }
 .photo-credits { font-size: 9px; line-height: 1.7; color: var(--muted-foreground); margin-top: 20px; }
+
+/* The stay: guidebook link and the only two things to bring. */
+.guide-section { display: grid; gap: 24px; padding-block: 52px; border-top: 1px solid var(--border); }
+.guide-heading h2 { line-height: 1.18; }
+.guide-heading h2 em { font-size: 0.62em; }
+.guide-body { display: grid; gap: 18px; justify-items: start; }
+.guide-copy { font-size: 14px; line-height: 1.7; color: var(--muted-foreground); max-width: 46ch; }
+.guide-copy strong { color: var(--foreground); font-weight: 500; }
+.guide-link { display: inline-flex; align-items: center; gap: 9px; min-height: 42px; padding: 10px 24px; border: 1px solid var(--input); border-radius: 999px; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--foreground); transition: background-color .2s ease, color .2s ease, border-color .2s ease; }
+.guide-link:hover { background: var(--primary); color: var(--primary-foreground); border-color: var(--primary); }
+
 @media (min-width: 768px) {
   .page-width { width: min(100% - 96px, 1120px); }
   h2 { font-size: 60px; }
@@ -188,6 +199,8 @@ p { line-height: 1.7; }
   .hero-content .details-rsvp { min-height: 42px; padding: 10px 26px; }
   .rsvp-date { margin-top: 40px; }
   .spa-pass-note { margin-top: 28px; }
+  .guide-section { grid-template-columns: 1fr 1.25fr; gap: 90px; padding-block: 110px; align-items: start; }
+  .guide-copy { font-size: 15px; }
 }
 @media (max-width: 374px) {
   .page-width { width: calc(100% - 36px); }

@@ -78,3 +78,4 @@
 - [x] Itinerary heading: "Vibe-based" set smaller than "The plan" (0.62em) with a touch more line-height
 - [x] Favicon is now a sunflower (golden petals, espresso centre) — public/favicon.png, old Lovable icon removed
 - [x] Update departure to 12:30pm, spa and booking prompts to 2pm, and Tally (verified on invitation preview and published Tally)
+- [x] Add the Touchstay stay guidebook link + things to bring: pajamas, a non-glass water bottle

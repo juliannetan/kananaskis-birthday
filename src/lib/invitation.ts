@@ -14,4 +14,5 @@ export const invitation = {
   spaSlotLabel: '2pm',
   spaBookingUrl: 'https://book.onagilysys.com/onecart/spa/services/2549/KananaskisNordicSpa?date=2026-11-28&serviceId=34475',
   tallyUrl: 'https://tally.so/r/RWKekP',
+  guidebookUrl: 'https://guide.touchstay.com/guest/bxaG3PomW6bIl',
 } as const;

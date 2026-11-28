@@ -36,4 +36,7 @@ describe('Birthday invitation requirements', () => {
   it('sends RSVP to the published Tally form', () => {
     expect(invitation.tallyUrl).toBe('https://tally.so/r/RWKekP');
   });
+  it('links the stay guidebook for questions and what to bring', () => {
+    expect(invitation.guidebookUrl).toBe('https://guide.touchstay.com/guest/bxaG3PomW6bIl');
+  });
 });
