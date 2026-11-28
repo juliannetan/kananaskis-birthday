@@ -101,3 +101,4 @@
 - [x] Parking line updated: second car takes the visitor stall or nearby street; guidebook line now points there for parking details
 
 - [x] Recheck host email logistics: stall 15, outdoor visitor stalls 24–34 only, street parking walk, arrival/elevator directions and no parking registration/payment; remove guidebook Wi-Fi mention
+- [x] Parking fallback on the page: if visitor stalls are full, an empty underground stall is fine — the paid lot is not operating yet

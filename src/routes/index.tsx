@@ -64,6 +64,7 @@ function Index() {
             <div className="stay-fact"><p className="eyebrow text-gold">Parking</p><p>Stall {invitation.parkingStall} · underground</p></div>
           </div>
           <p className="stay-parking">The second car can use visitor stalls {invitation.visitorParkingStalls.first}–{invitation.visitorParkingStalls.last} ({invitation.visitorParkingStalls.location}, not in the parkade). They’re first come, first served and may fill up. Nearby street parking is a {invitation.streetParkingWalkMinutes.min}–{invitation.streetParkingWalkMinutes.max} minute walk.</p>
+          <p className="stay-parking">{invitation.parkingFallback}</p>
           <p className="stay-parking">The parkade ceiling is {invitation.parkadeHeight}.{!invitation.parkingRegistrationRequired && !invitation.parkingPaymentRequired && ' No parking registration or payment is needed at this time, per the host.'}</p>
           <div><p className="eyebrow text-gold">Finding the building</p><p className="stay-parking">{invitation.arrivalDirections}</p></div>
           <div><p className="eyebrow text-gold">Up to the Airbnb</p><p className="stay-parking">{invitation.elevatorDirections}</p></div>

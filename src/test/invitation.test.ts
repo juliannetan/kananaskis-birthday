@@ -77,6 +77,11 @@ describe('Birthday invitation requirements', () => {
   it('allows a two to five minute walk from nearby street parking', () => {
     expect(invitation.streetParkingWalkMinutes).toEqual({ min: 2, max: 5 });
   });
+  it('lets the second car take an empty underground stall when visitor parking is full', () => {
+    expect(invitation.parkingFallback).toContain('empty stall in the underground parkade');
+    expect(invitation.parkingFallback).toContain('paid lot isn’t operating yet');
+    expect(pageSource).toContain('invitation.parkingFallback');
+  });
   it('requires no parking registration at the time of the stay', () => {
     expect(invitation.parkingRegistrationRequired).toBe(false);
   });
