@@ -94,6 +94,11 @@ describe('Birthday invitation requirements', () => {
     expect(pageSource).toContain('Check out by 11am');
     expect(pageSource).not.toContain('leave as late as we’d like');
   });
+  it('links the Kananaskis conservation pass purchase page from the drive note', () => {
+    expect(invitation.conservationPassUrl).toBe('https://conservationpass.alberta.ca/kcp');
+    expect(pageSource).toContain('invitation.conservationPassUrl');
+    expect(pageSource).toContain('drive-pass-link');
+  });
   it('sends RSVP to the published Tally form', () => {
     expect(invitation.tallyUrl).toBe('https://tally.so/r/RWKekP');
   });

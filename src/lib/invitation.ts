@@ -39,5 +39,6 @@ export const invitation = {
   parkadeHeight: `7'0"`,
   spaSlotLabel: '2pm',
   tallyUrl: 'https://tally.so/r/RWKekP',
+  conservationPassUrl: 'https://conservationpass.alberta.ca/kcp',
   guidebookUrl: 'https://guide.touchstay.com/guest/bxaG3PomW6bIl',
 } as const;

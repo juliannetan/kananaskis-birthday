@@ -122,7 +122,7 @@ function Journey() {
           <div className="route-middle"><span>HWY 1 → HWY 40 SOUTH</span><div className="route-track"><Car size={22} /><ArrowRight size={22} /></div><span>~100 KM · ~1 HR 15 MIN</span></div>
           <div className="route-destination"><Mountain size={24} strokeWidth={1.2} /><h3>Yora Nordic Spa</h3><span>Arrive by {invitation.spaSlotLabel}</span></div>
         </div>
-        <div className="drive-note"><span>Kananaskis charges a conservation pass — $15 per vehicle per day. Carpools are a W.</span></div>
+        <div className="drive-note"><span>Kananaskis charges a conservation pass — $15 per vehicle per day. Carpools are a W.</span><a className="drive-pass-link" href={invitation.conservationPassUrl} target="_blank" rel="noreferrer">Buy the pass <ArrowUpRight size={12} aria-hidden="true" /></a></div>
         <div className="map-frame"><iframe title="Map from Calgary to Yora Nordic Spa Kananaskis" src="https://www.google.com/maps?saddr=Calgary,+AB&daddr=Yora+Nordic+Spa,+Kananaskis+Village,+AB&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade" /></div>
         <MapDirections googleUrl={invitation.spaDirectionsUrl} appleUrl={invitation.spaAppleDirectionsUrl} className="directions-link" />
       </div>
