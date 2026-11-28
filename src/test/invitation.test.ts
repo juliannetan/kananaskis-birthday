@@ -46,7 +46,7 @@ describe('Birthday invitation requirements', () => {
     expect(invitation.accommodationKind).toBe('Airbnb');
     expect(invitation.accommodationArticle).toBe('an');
     expect(pageSource).toContain('invitation.accommodationKind');
-    expect(pageSource).toContain('Dinner’s at the Airbnb.');
+    expect(pageSource).toContain('It’s at the Airbnb — nothing to book.');
     expect(pageSource.toLowerCase()).not.toContain('hot pot');
     expect(pageSource.toLowerCase()).not.toContain('hotpot');
   });

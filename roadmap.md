@@ -88,3 +88,4 @@
 - [x] Rental word settled: it's a unit like an apartment, so the page says "a suite in Canmore" and "Dinner's at the suite."
 - [x] Hot pot dinner kept a surprise — no hot pot wording on the page or in Tally
 - [x] Venue word settled with the owner: the page says "an Airbnb in Canmore" and "Dinner's at the Airbnb."
+- [x] Dinner line smoothed to flow and sound handled: "Good food, a gentle night, I think. It's at the Airbnb — nothing to book."
