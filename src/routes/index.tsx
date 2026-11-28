@@ -22,7 +22,7 @@ const timeline = [
   { time: `By ${invitation.departureLabel}`, title: "Departures", icon: Car, note: `We’re meeting at ${invitation.meetUpPlace} by ${invitation.departureLabel} and carpooling out from there.` },
   { time: `By ${invitation.spaSlotLabel}`, title: "Spa and chill", icon: Waves, note: "Towels, spa shoes, robe, and lockers provided. Sun hopefully too." },
   { time: "Whenever we’re ready", title: "Check in", icon: Moon, note: <><strong>Your accommodation is already taken care of, and it’s my gift</strong> — {invitation.accommodationArticle} {invitation.accommodationKind} in Canmore, about 40 minutes from the spa; I’ll send the address closer to the date.</> },
-  { time: "Until hopefully-not-so-late", title: "Dinner", icon: Check, note: "Good food, a gentle night, I think. It’s at the Airbnb — nothing to book." },
+  { time: "Until hopefully-not-so-late", title: "Dinner", icon: Check, note: "Good food, a gentle night, I think. We’re prepping dinner at the Airbnb — just bring yourself." },
   { time: "Sunday, November 29", title: "Brunch", icon: Coffee, note: "Really loose — maybe brunch, maybe a short hike. Stay the day and leave as late as we’d like." },
 ];
 
