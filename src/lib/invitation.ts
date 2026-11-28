@@ -14,6 +14,7 @@ export const invitation = {
   arrivalHour: 14,
   arrivalMinute: 0,
   accommodationCovered: true,
+  accommodationKind: 'suite',
   accommodationTown: 'Canmore',
   accommodationDriveMinutes: 40,
   accommodationAddressTiming: 'closer to the date',

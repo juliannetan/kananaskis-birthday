@@ -84,3 +84,6 @@
 - [x] Correct Evett's spelling, remove the late-arrival line, and add the two-car pickup plan
 - [x] Add a swimsuit to the packing list and remove "That's it, really."
 - [x] Spa-pass booking prompt ($173, 2pm slot) cut from the closing band — everyone has booked; the old-name Google listing note cut from the drive note too
+- [x] Dinner is at the rental itself — page reads "Dinner's at the house."; the stay is named a guesthouse in Canmore
+- [x] Rental word settled: it's a unit like an apartment, so the page says "a suite in Canmore" and "Dinner's at the suite."
+- [x] Hot pot dinner kept a surprise — no hot pot wording on the page or in Tally
