@@ -53,8 +53,11 @@ describe('Birthday invitation requirements', () => {
   it('sends RSVP to the published Tally form', () => {
     expect(invitation.tallyUrl).toBe('https://tally.so/r/RWKekP');
   });
-  it('links the stay guidebook for questions and what to bring', () => {
+  it('links the stay guidebook and never promises questions the page doesn’t ask', () => {
     expect(invitation.guidebookUrl).toBe('https://guide.touchstay.com/guest/bxaG3PomW6bIl');
+    expect(pageSource).not.toContain('Questions<br />');
+    expect(pageSource).toContain('What to bring');
+    expect(pageSource).toContain('and what to know');
   });
   it('meets at Evett’s place by 12:30pm before carpooling out', () => {
     expect(invitation.meetUpPlace).toBe('Evett’s place');

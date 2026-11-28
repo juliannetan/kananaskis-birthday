@@ -53,7 +53,7 @@ function Index() {
 
 
       <section className="guide-section page-width" id="guidebook">
-        <div className="guide-heading"><p className="eyebrow text-gold">The stay</p><h2>Questions<br /><em>and things to bring</em></h2></div>
+        <div className="guide-heading"><p className="eyebrow text-gold">The stay</p><h2>What to bring<br /><em>and what to know</em></h2></div>
         <div className="guide-body"><p className="guide-copy">Bring a swimsuit, a set of pajamas, and a non-glass water bottle.</p><p className="guide-copy">Everything else — check-in, parking, the WiFi, the house rules — is in the guidebook.</p><a className="guide-link" href={invitation.guidebookUrl} target="_blank" rel="noreferrer">Open the guidebook <ArrowUpRight size={13} aria-hidden="true" /></a></div>
       </section>
 

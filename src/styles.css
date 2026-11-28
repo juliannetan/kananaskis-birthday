@@ -180,7 +180,7 @@ p { line-height: 1.7; }
 .carpool-card h4 { margin: 4px 0 3px; font-family: var(--font-display); font-size: 25px; font-weight: 400; line-height: 1.2; }
 .carpool-pickup { margin: 0; font-size: 13px; line-height: 1.6; color: var(--alpine-muted); }
 
-/* The stay: guidebook link and the only two things to bring. */
+/* The stay: what to bring and the guidebook link. */
 .guide-section { display: grid; gap: 24px; padding-block: 52px; border-top: 1px solid var(--border); }
 .guide-heading h2 { line-height: 1.18; }
 .guide-heading h2 em { font-size: 0.62em; }
