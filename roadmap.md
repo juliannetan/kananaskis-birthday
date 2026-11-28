@@ -103,3 +103,5 @@
 - [x] Recheck host email logistics: stall 15, outdoor visitor stalls 24–34 only, street parking walk, arrival/elevator directions and no parking registration/payment; remove guidebook Wi-Fi mention
 - [x] Remove unconfirmed empty-stall advice; second car uses outdoor visitor stalls or nearby street parking
 - [x] Stay section trimmed: one short parking line, one ceiling line, one-line building and elevator directions; no duplicate guidebook sentence
+
+- [x] Keep the 7-foot clearance with dedicated underground parking, separate from outdoor visitor parking

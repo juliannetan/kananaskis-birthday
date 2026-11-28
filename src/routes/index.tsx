@@ -63,8 +63,8 @@ function Index() {
             <div className="stay-fact"><p className="eyebrow text-gold">The unit</p><p>{invitation.stayUnit}</p></div>
             <div className="stay-fact"><p className="eyebrow text-gold">Parking</p><p>Stall {invitation.parkingStall} · underground</p></div>
           </div>
+          <p className="stay-parking">Underground clearance: {invitation.parkadeHeight}. Indigo isn’t operating yet — no registration or payment needed for stall {invitation.parkingStall} at this time.</p>
           <p className="stay-parking">{invitation.parkingSecondCar}</p>
-          <p className="stay-parking">Ceiling {invitation.parkadeHeight}. Indigo isn’t operating yet — no registration or payment needed for stall {invitation.parkingStall} at this time.</p>
           <div><p className="eyebrow text-gold">Finding the building</p><p className="stay-parking">{invitation.arrivalDirections}</p></div>
           <div><p className="eyebrow text-gold">Up to the Airbnb</p><p className="stay-parking">{invitation.elevatorDirections}</p></div>
           <a className="guide-link" href={invitation.guidebookUrl} target="_blank" rel="noreferrer">Open the guidebook <ArrowUpRight size={13} aria-hidden="true" /></a>
