@@ -81,10 +81,12 @@ describe('Birthday invitation requirements', () => {
     expect(invitation.parkingSecondCar).not.toContain('empty underground stall');
     expect(invitation.parkingSecondCar).not.toContain('paid lot');
   });
-  it('requires no parking registration at the time of the stay', () => {
+  it('requires no registration for dedicated stall 15 at the time of the stay', () => {
+    expect(invitation.parkingStall).toBe('15');
     expect(invitation.parkingRegistrationRequired).toBe(false);
   });
-  it('requires no parking payment at the time of the stay', () => {
+  it('requires no payment for dedicated stall 15 at the time of the stay', () => {
+    expect(invitation.parkingStall).toBe('15');
     expect(invitation.parkingPaymentRequired).toBe(false);
   });
   it('keeps Sunday loose but honest about the 11am check-out', () => {
