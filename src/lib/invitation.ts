@@ -28,7 +28,7 @@ export const invitation = {
   checkInLabel: 'From 4:00pm',
   checkOutLabel: 'By 11:00am',
   stayUnit: 'Unit 403, floor 4',
-  parkingLabel: 'One stall per unit',
+  parkingStall: '11',
   parkadeHeight: `7'0"`,
   spaSlotLabel: '2pm',
   tallyUrl: 'https://tally.so/r/RWKekP',

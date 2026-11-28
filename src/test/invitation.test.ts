@@ -61,11 +61,11 @@ describe('Birthday invitation requirements', () => {
     expect(invitation.checkInLabel).toBe('From 4:00pm');
     expect(invitation.checkOutLabel).toBe('By 11:00am');
     expect(invitation.stayUnit).toBe('Unit 403, floor 4');
-    expect(invitation.parkingLabel).toBe('One stall per unit');
+    expect(invitation.parkingStall).toBe('11');
     expect(pageSource).toContain('invitation.checkInLabel');
     expect(pageSource).toContain('invitation.checkOutLabel');
     expect(pageSource).toContain('invitation.stayUnit');
-    expect(pageSource).toContain('invitation.parkingLabel');
+    expect(pageSource).toContain('invitation.parkingStall');
     expect(pageSource).not.toContain('5826');
     expect(pageSource).not.toContain('461936');
     expect(pageSource.toLowerCase()).not.toContain('hydeaway403');
