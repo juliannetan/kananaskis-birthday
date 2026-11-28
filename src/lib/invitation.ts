@@ -17,10 +17,7 @@ export const invitation = {
   accommodationTown: 'Canmore',
   accommodationDriveMinutes: 40,
   accommodationAddressTiming: 'closer to the date',
-  spaPassCad: 173,
-  spaSlotHour: 14,
   spaSlotLabel: '2pm',
-  spaBookingUrl: 'https://book.onagilysys.com/onecart/spa/services/2549/KananaskisNordicSpa?date=2026-11-28&serviceId=34475',
   tallyUrl: 'https://tally.so/r/RWKekP',
   guidebookUrl: 'https://guide.touchstay.com/guest/bxaG3PomW6bIl',
 } as const;

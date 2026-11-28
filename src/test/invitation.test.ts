@@ -1,4 +1,8 @@
 import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
+
+const pageSource = readFileSync(path.resolve(process.cwd(), 'src/routes/index.tsx'), 'utf8');
 import { invitation } from '@/lib/invitation';
 
 describe('Birthday invitation requirements', () => {
@@ -23,15 +27,20 @@ describe('Birthday invitation requirements', () => {
     expect(invitation.accommodationAddressTiming).toBe('closer to the date');
   });
 
-  it('tells guests to book the $173 spa pass themselves', () => {
-    expect(invitation.spaPassCad).toBe(173);
-    expect(invitation.spaBookingUrl).toMatch(/^https:\/\/book\.onagilysys\.com\//);
-    expect(invitation.spaBookingUrl).toContain('date=2026-11-28');
+  it('no longer asks guests to book the spa pass — everyone has booked', () => {
+    expect(pageSource).not.toContain('$173');
+    expect(pageSource).not.toContain('Book the');
+    expect(pageSource).not.toContain('spaBookingUrl');
   });
-  it('prompts guests to book the 2pm spa slot', () => {
-    expect(invitation.spaSlotHour).toBe(14);
+  it('drops the old-name note from the drive section', () => {
+    expect(pageSource).not.toContain('Same place, new name');
+    expect(pageSource).not.toContain('Kananaskis Nordic Spa.');
+    expect(pageSource).toContain('conservation pass');
+  });
+  it('still arrives at the spa at 2pm', () => {
     expect(invitation.spaSlotLabel).toBe('2pm');
-    expect(invitation.spaSlotHour).toBe(invitation.arrivalHour);
+    expect(invitation.arrivalHour).toBe(14);
+    expect(invitation.arrivalMinute).toBe(0);
   });
   it('sends RSVP to the published Tally form', () => {
     expect(invitation.tallyUrl).toBe('https://tally.so/r/RWKekP');

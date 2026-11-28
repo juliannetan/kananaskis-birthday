@@ -57,7 +57,7 @@ function Index() {
         <div className="guide-body"><p className="guide-copy">Bring a swimsuit, a set of pajamas, and a non-glass water bottle.</p><p className="guide-copy">Everything else — check-in, parking, the WiFi, the house rules — is in the guidebook.</p><a className="guide-link" href={invitation.guidebookUrl} target="_blank" rel="noreferrer">Open the guidebook <ArrowUpRight size={13} aria-hidden="true" /></a></div>
       </section>
 
-      <div className="closing-band"><section id="rsvp" className="rsvp-section page-width"><Mountain className="rsvp-mountain" size={40} strokeWidth={1} aria-hidden="true" /><span className="rsvp-date"><strong>See you in the Mountains.</strong><span>November 28 – 29 · Tyra’s Birthday</span></span><div className="spa-pass-note"><strong>One thing to book: your spa pass, $173, directly with Yora.</strong> Book the {invitation.spaSlotLabel} slot, and grab yours as soon as you’re in. It’s fully refundable up to 24 hours before — a “maybe” risks nothing. <a href={invitation.spaBookingUrl} target="_blank" rel="noreferrer">Book the {invitation.spaSlotLabel} slot <ArrowUpRight size={13} aria-hidden="true" /></a></div></section>
+      <div className="closing-band"><section id="rsvp" className="rsvp-section page-width"><Mountain className="rsvp-mountain" size={40} strokeWidth={1} aria-hidden="true" /><span className="rsvp-date"><strong>See you in the Mountains.</strong><span>November 28 – 29 · Tyra’s Birthday</span></span></section>
 
       </div>
     </main>
@@ -107,7 +107,7 @@ function Journey() {
           <div className="route-middle"><span>HWY 1 → HWY 40 SOUTH</span><div className="route-track"><Car size={22} /><ArrowRight size={22} /></div><span>~100 KM · ~1 HR 15 MIN</span></div>
           <div className="route-destination"><Mountain size={24} strokeWidth={1.2} /><h3>Yora Nordic Spa</h3><span>Arrive by {invitation.spaSlotLabel}</span></div>
         </div>
-        <div className="drive-note"><span>Same place, new name. Google still lists it as Kananaskis Nordic Spa.<br />Kananaskis charges a conservation pass — $15 per vehicle per day. Carpools are a W.</span></div>
+        <div className="drive-note"><span>Kananaskis charges a conservation pass — $15 per vehicle per day. Carpools are a W.</span></div>
         <div className="map-frame"><iframe title="Map from Calgary to Yora Nordic Spa Kananaskis" src="https://www.google.com/maps?saddr=Calgary,+AB&daddr=Yora+Nordic+Spa,+Kananaskis+Village,+AB&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade" /></div>
         <Button asChild variant="link" className="directions-link"><a href="https://www.google.com/maps/dir/?api=1&origin=Calgary,+AB&destination=Yora+Nordic+Spa,+Kananaskis+Village,+AB" target="_blank" rel="noreferrer">Open directions <ArrowUpRight /></a></Button>
       </div>

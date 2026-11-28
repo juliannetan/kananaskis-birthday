@@ -83,3 +83,4 @@
 - [x] Pin Evett's address (6720 Temple Drive Northeast, Calgary) on a Google Maps embed with directions
 - [x] Correct Evett's spelling, remove the late-arrival line, and add the two-car pickup plan
 - [x] Add a swimsuit to the packing list and remove "That's it, really."
+- [x] Spa-pass booking prompt ($173, 2pm slot) cut from the closing band — everyone has booked; the old-name Google listing note cut from the drive note too

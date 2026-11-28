@@ -126,7 +126,6 @@ p { line-height: 1.7; }
 
 .closing-band { position: relative; background: var(--closing); border-top: 1px solid color-mix(in oklab, var(--foreground) 24%, transparent); }
 .closing-band::before { content: ""; position: absolute; top: -4.5px; left: 50%; width: 8px; height: 8px; transform: translateX(-50%) rotate(45deg); background: var(--gold); }
-.closing-band .spa-pass-note { background: color-mix(in oklab, oklch(0.97 0.006 60) 62%, transparent); }
 .journey-section { background: var(--alpine); color: var(--alpine-foreground); padding-block: 44px; }
 .route-line { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .85fr) minmax(0, 1fr); gap: 10px; margin-top: 26px; align-items: end; }
 .route-destination, .route-origin { min-width: 0; }
@@ -157,9 +156,6 @@ p { line-height: 1.7; }
 .rsvp-date { display: grid; gap: 10px; margin-top: 22px; }
 .rsvp-date strong { font-family: var(--font-display); font-weight: 400; font-style: italic; font-size: clamp(21px, 5.6vw, 36px); line-height: 1.16; color: var(--foreground); }
 .rsvp-date span { font-size: 14px; letter-spacing: .06em; color: var(--muted-foreground); }
-.spa-pass-note { margin-top: 18px; padding: 18px 20px; border: 1px solid var(--border); border-radius: 14px; background: color-mix(in oklab, var(--card) 55%, transparent); font-size: 13.5px; line-height: 1.65; color: var(--muted-foreground); max-width: 46ch; margin-inline: auto; }
-.spa-pass-note strong { color: var(--foreground); font-weight: 500; }
-.spa-pass-note a { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; padding-block: 12px; color: color-mix(in oklab, var(--gold) 72%, var(--foreground)); font-size: 11.5px; letter-spacing: .09em; text-transform: uppercase; }
 .photo-credits { font-size: 9px; line-height: 1.7; color: var(--muted-foreground); margin-top: 20px; }
 
 /* Meet here: the meetup address, pinned. */
@@ -220,7 +216,6 @@ p { line-height: 1.7; }
   .hero-content .details-block .detail p:last-child { font-size: 21px; }
   .hero-content .details-rsvp { min-height: 42px; padding: 10px 26px; }
   .rsvp-date { margin-top: 40px; }
-  .spa-pass-note { margin-top: 28px; }
   .meet-block { grid-template-columns: 1fr 1.15fr; gap: 46px; align-items: center; padding-bottom: 44px; }
   .meet-map { height: 280px; }
   .carpool-block { padding-block: 36px; }
