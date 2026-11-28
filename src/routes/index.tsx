@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowUpRight, ArrowDown, ArrowRight, Mountain, MapPin, Car, Waves, Moon, Coffee, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -26,6 +27,15 @@ const timeline = [
   { time: "Sunday, November 29", title: "Brunch", icon: Coffee, note: "Really loose — maybe brunch, maybe a short hike. Stay the day and leave as late as we’d like." },
 ];
 
+
+// A phone only hands a Google Maps tap to the Maps app when the link opens in the same tab.
+function useMapsInNewTab() {
+  const [opensInNewTab, setOpensInNewTab] = useState(true);
+  useEffect(() => {
+    setOpensInNewTab(!window.matchMedia("(pointer: coarse)").matches);
+  }, []);
+  return opensInNewTab;
+}
 
 function Index() {
   return (
@@ -65,6 +75,9 @@ function Index() {
 }
 
 function Journey() {
+  const mapsInNewTab = useMapsInNewTab();
+  const mapsLinkProps = mapsInNewTab ? { target: "_blank", rel: "noreferrer" } : {};
+
   return (
     <section className="journey-section" id="the-drive">
       <div className="page-width">
@@ -75,7 +88,7 @@ function Journey() {
             <p className="meet-address">{invitation.meetUpAddress}</p>
             <p className="meet-time">By {invitation.departureLabel}</p>
             <Button asChild variant="link" className="meet-directions">
-              <a href={invitation.meetUpDirectionsUrl} target="_blank" rel="noreferrer">Open directions <ArrowUpRight /></a>
+              <a href={invitation.meetUpDirectionsUrl} {...mapsLinkProps}>Open directions <ArrowUpRight /></a>
             </Button>
           </div>
           <div className="meet-map">
@@ -109,7 +122,7 @@ function Journey() {
         </div>
         <div className="drive-note"><span>Kananaskis charges a conservation pass — $15 per vehicle per day. Carpools are a W.</span></div>
         <div className="map-frame"><iframe title="Map from Calgary to Yora Nordic Spa Kananaskis" src="https://www.google.com/maps?saddr=Calgary,+AB&daddr=Yora+Nordic+Spa,+Kananaskis+Village,+AB&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade" /></div>
-        <Button asChild variant="link" className="directions-link"><a href="https://www.google.com/maps/dir/?api=1&origin=Calgary,+AB&destination=Yora+Nordic+Spa,+Kananaskis+Village,+AB" target="_blank" rel="noreferrer">Open directions <ArrowUpRight /></a></Button>
+        <Button asChild variant="link" className="directions-link"><a href={invitation.spaDirectionsUrl} {...mapsLinkProps}>Open directions <ArrowUpRight /></a></Button>
       </div>
     </section>
   );

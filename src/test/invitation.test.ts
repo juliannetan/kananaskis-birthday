@@ -74,4 +74,11 @@ describe('Birthday invitation requirements', () => {
     expect(invitation.meetUpMapUrl).toContain('6720+Temple+Drive+NE');
     expect(invitation.meetUpDirectionsUrl).toContain('destination=6720+Temple+Drive+NE');
   });
+  it('sends map taps to the Google Maps app on a phone', () => {
+    expect(invitation.meetUpDirectionsUrl).toBe('https://www.google.com/maps/dir/?api=1&destination=6720+Temple+Drive+NE,+Calgary,+AB&travelmode=driving');
+    expect(invitation.spaDirectionsUrl).toBe('https://www.google.com/maps/dir/?api=1&origin=Calgary,+AB&destination=Yora+Nordic+Spa,+Kananaskis+Village,+AB&travelmode=driving');
+    expect(pageSource).toContain('invitation.spaDirectionsUrl');
+    expect(pageSource).toContain('mapsLinkProps');
+    expect(pageSource).not.toContain('target="_blank" rel="noreferrer">Open directions');
+  });
 });

@@ -6,7 +6,8 @@ export const invitation = {
   meetUpPlace: 'Evett’s place',
   meetUpAddress: '6720 Temple Drive Northeast, Calgary',
   meetUpMapUrl: 'https://www.google.com/maps?q=6720+Temple+Drive+NE,+Calgary,+AB&output=embed',
-  meetUpDirectionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=6720+Temple+Drive+NE,+Calgary,+AB',
+  meetUpDirectionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=6720+Temple+Drive+NE,+Calgary,+AB&travelmode=driving',
+  spaDirectionsUrl: 'https://www.google.com/maps/dir/?api=1&origin=Calgary,+AB&destination=Yora+Nordic+Spa,+Kananaskis+Village,+AB&travelmode=driving',
   carpool: [
     { car: 'Evett’s car', driver: 'Julianne', pickup: 'Marinel picks up Tyra' },
     { car: 'Jolois’s car', driver: 'Jolois', pickup: 'Jolois picks up Bianca' },

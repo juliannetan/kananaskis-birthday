@@ -90,3 +90,4 @@
 - [x] Venue word settled with the owner: the page says "an Airbnb in Canmore" and "Dinner's at the Airbnb."
 - [x] Dinner line smoothed to flow and sound handled: "Good food, a gentle night, I think. We're prepping dinner at the Airbnb — just bring yourself." Hot pot remains a surprise.
 - [x] Stay section heading changed to "What to bring / and what to know" — "Questions" cut because no questions sit underneath it
+- [x] Map links open the Google Maps app on phones (same-tab on touch, new tab on desktop); spa directions URL moved into invitation.ts
