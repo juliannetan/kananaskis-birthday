@@ -102,3 +102,4 @@
 
 - [x] Recheck host email logistics: stall 15, outdoor visitor stalls 24–34 only, street parking walk, arrival/elevator directions and no parking registration/payment; remove guidebook Wi-Fi mention
 - [x] Parking fallback on the page: if visitor stalls are full, an empty underground stall is fine — the paid lot is not operating yet
+- [x] Stay section trimmed: one short parking line, one ceiling line, one-line building and elevator directions; no duplicate guidebook sentence

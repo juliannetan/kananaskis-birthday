@@ -63,12 +63,10 @@ function Index() {
             <div className="stay-fact"><p className="eyebrow text-gold">The unit</p><p>{invitation.stayUnit}</p></div>
             <div className="stay-fact"><p className="eyebrow text-gold">Parking</p><p>Stall {invitation.parkingStall} · underground</p></div>
           </div>
-          <p className="stay-parking">The second car can use visitor stalls {invitation.visitorParkingStalls.first}–{invitation.visitorParkingStalls.last} ({invitation.visitorParkingStalls.location}, not in the parkade). They’re first come, first served and may fill up. Nearby street parking is a {invitation.streetParkingWalkMinutes.min}–{invitation.streetParkingWalkMinutes.max} minute walk.</p>
-          <p className="stay-parking">{invitation.parkingFallback}</p>
-          <p className="stay-parking">The parkade ceiling is {invitation.parkadeHeight}.{!invitation.parkingRegistrationRequired && !invitation.parkingPaymentRequired && ' No parking registration or payment is needed at this time, per the host.'}</p>
+          <p className="stay-parking">{invitation.parkingSecondCar}</p>
+          <p className="stay-parking">Ceiling {invitation.parkadeHeight}. No registration or payment needed.</p>
           <div><p className="eyebrow text-gold">Finding the building</p><p className="stay-parking">{invitation.arrivalDirections}</p></div>
           <div><p className="eyebrow text-gold">Up to the Airbnb</p><p className="stay-parking">{invitation.elevatorDirections}</p></div>
-          <p className="guide-copy">House rules and more parking details are in the guidebook.</p>
           <a className="guide-link" href={invitation.guidebookUrl} target="_blank" rel="noreferrer">Open the guidebook <ArrowUpRight size={13} aria-hidden="true" /></a>
           <Button asChild variant="outline" className="guide-link"><Link to="/guest-details"><LockKeyhole size={14} /> Door codes &amp; Wi-Fi</Link></Button>
           <div className="stay-address"><p className="eyebrow text-gold">The address</p><p className="stay-address-line">{invitation.accommodationAddress}</p><MapDirections googleUrl={invitation.accommodationDirectionsUrl} appleUrl={invitation.accommodationAppleDirectionsUrl} className="stay-directions" /></div>

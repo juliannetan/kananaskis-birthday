@@ -78,9 +78,9 @@ describe('Birthday invitation requirements', () => {
     expect(invitation.streetParkingWalkMinutes).toEqual({ min: 2, max: 5 });
   });
   it('lets the second car take an empty underground stall when visitor parking is full', () => {
-    expect(invitation.parkingFallback).toContain('empty stall in the underground parkade');
-    expect(invitation.parkingFallback).toContain('paid lot isn’t operating yet');
-    expect(pageSource).toContain('invitation.parkingFallback');
+    expect(invitation.parkingSecondCar).toContain('empty underground stall');
+    expect(invitation.parkingSecondCar).toContain('paid lot isn’t running yet');
+    expect(pageSource).toContain('invitation.parkingSecondCar');
   });
   it('requires no parking registration at the time of the stay', () => {
     expect(invitation.parkingRegistrationRequired).toBe(false);
