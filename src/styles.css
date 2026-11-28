@@ -206,7 +206,7 @@ p { line-height: 1.7; }
 .guest-page { padding-block: 28px 72px; min-height: 100svh; }
 .guest-back { padding-inline: 0; font-size: 12px; }
 .guest-section { max-width: 560px; margin: 52px auto 0; }
-.guest-section h1 { font-size: 48px; line-height: 1.1; margin-bottom: 28px; }
+.guest-section h1 { font-size: 34px; line-height: 1.1; margin-bottom: 28px; white-space: nowrap; }
 .guest-section .eyebrow { margin-bottom: 12px; }
 .guest-form { display: grid; gap: 16px; max-width: 360px; border-top: 1px solid var(--border); padding-top: 26px; }
 .guest-form label { font-size: 13px; }
@@ -266,6 +266,7 @@ p { line-height: 1.7; }
 @media (max-width: 374px) {
   .page-width { width: calc(100% - 36px); }
   .route-line h3 { font-size: 22px; }
+  .guest-section h1 { font-size: 30px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
